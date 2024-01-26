@@ -2,5 +2,5 @@ Working hours:
 
 |  Date  | Anni | Anita | Helene |
 |  ----  | ---- | ----- | ------ |
-| date | h | h | h |
+| 1.26.24 | 2h | h | h |
 | date | h | h | h |
