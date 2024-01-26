@@ -1,8 +1,4 @@
 Working hours:
 
-Anni:
-
-Anita:
-
-Helene:
-
+|  Date  | Anni | Anita | Helene |
+| ------ | ---- | ----- | ------ |
