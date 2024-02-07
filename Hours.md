@@ -3,4 +3,4 @@ Working hours:
 |  Date  | Anni | Anita | Helene |
 |  ----  | ---- | ----- | ------ |
 | 26.1.24 | 2h | 2h | 2h |
-| 7.2.24 | h | h | 2h |
+| 7.2.24 | 2h | h | 2h |
